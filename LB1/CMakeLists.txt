@@ -18,3 +18,7 @@ target_compile_options(LW1 PRIVATE
     -Wextra
     -Wpedantic
 )
+
+foreach(method lu tridiagonal iterative rotation qr)
+    configure_file(data/${method}.txt data/${method}.txt COPYONLY)
+endforeach()

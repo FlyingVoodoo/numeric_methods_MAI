@@ -46,6 +46,13 @@ external/
 # Output files
 *.txt
 !CMakeLists.txt
+!/LB1/data/
+/LB1/data/*
+!/LB1/data/lu.txt
+!/LB1/data/tridiagonal.txt
+!/LB1/data/iterative.txt
+!/LB1/data/rotation.txt
+!/LB1/data/qr.txt
 log.txt
 survivors.txt
 
